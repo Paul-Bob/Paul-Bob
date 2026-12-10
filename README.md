@@ -4,7 +4,7 @@ I work on [Avo](https://avohq.io), a [Ruby on Rails](https://rubyonrails.org) to
 
 Today I'm the CTO. We're a small team, so we all wear many hats. More than half of my pull requests there are in private repositories, but [you can browse the public ones](https://github.com/search?q=org%3Aavo-hq+author%3APaul-Bob+is%3Apr+is%3Amerged&type=pullrequests).
 
-Before Avo was my full-time job, I worked on [Zeroo](https://www.zeroo.pt), a system of reusable cups and smart dispensers. That's where I learned about IoT, RFID, [MQTT](https://mqtt.org), state machines and REST APIs.
+Before Avo was my full-time job, I worked on [Zeroo](https://www.zeroo.pt), a system of reusable cups and smart dispensers.
 
 My career started at The Loop Co., right after I finished university and my internship there. Then my open source contributions to Avo brought me new opportunities and changed where it went. Now that AI agents write so much of our code, I don't think an open source contribution can have the impact it used to. That's a bigger topic, and nobody reads a README that long.
 
