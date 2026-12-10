@@ -1,39 +1,20 @@
-### Hi there 👋 I'm Bob, Paul Bob
+Hi, I'm Bob, Paul Bob.
 
-<!--
- <div >
-  <a href="https://github.com/Paul-Bob">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Paul-Bob&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
--->
+I work on [Avo](https://avohq.io), a [Ruby on Rails](https://rubyonrails.org) toolkit for admin panels and internal tools. I was a user first. In 2022, as an intern at [The Loop Co.](https://theloop.pt), I opened [an issue](https://github.com/avo-hq/avo/issues/870), and Avo's founder, [Adrian Marin](https://github.com/adrianthedev), said they were open to PRs. [My first one](https://github.com/avo-hq/avo/pull/880) was merged the same day.
 
-<!--
-### Academic Knowledge
-<div style="display: inline_block"><br>
-  <img align="center" alt="Bob-C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img align="center" alt="Bob-C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white">
-  <img align="center" alt="Bob-C#" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
-  <img align="center" alt="Bob-HTML" src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
-  <img align="center" alt="Bob-CSS" src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">
-  <img align="center" alt="Bob-Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  <img align="center" alt="Bob-Net" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white">
-  <img align="center" alt="Bob-Kotlin" src="https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white">
-  <img align="center" alt="Bob-Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-</div>
+Today I'm the CTO. We're a small team, so we all wear many hats. More than half of my pull requests there are in private repositories, but [you can browse the public ones](https://github.com/search?q=org%3Aavo-hq+author%3APaul-Bob+is%3Apr+is%3Amerged&type=pullrequests).
 
-### Profesional Knowledge
-<div style="display: inline_block"><br>
-  <img align="center" alt="Bob-HTML" src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
-  <img align="center" alt="Bob-JS" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img align="center" alt="Bob-RB" src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white">
-  <img align="center" alt="Bob-RAILS" src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=ruby-on-rails&logoColor=white">
-  <img align="center" alt="Bob-POSTGRES" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-</div>
--->
+Before Avo was my full-time job, I worked on [Zeroo](https://www.zeroo.pt), a system of reusable cups and smart dispensers, built with Rails and with Avo as its back office. That's where I learned about IoT, RFID, [MQTT](https://mqtt.org), state machines and REST APIs.
 
-### Agent skills
+My career started at The Loop Co., right after I finished university and my internship there. Then my open source contributions to Avo brought me new opportunities and changed where it went. Now that AI agents write so much of our code, I don't think an open source contribution can have the impact it used to. That's a bigger topic, and nobody reads a README that long.
 
-- [coexist](https://github.com/Paul-Bob/coexist): PR and issue descriptions with a short part for people and the agent's context folded underneath.
+I still think it's important to fix problems at the source, so when a tool I use breaks, I try to send the fix upstream. It takes longer than complaining, but it works better. I've had patches merged in [RubyGems](https://github.com/ruby/rubygems/pulls?q=is%3Apr+is%3Amerged+author%3APaul-Bob), [Chromium](https://chromium-review.googlesource.com/q/owner:5280975+status:merged), [Lexxy](https://github.com/basecamp/lexxy/pulls?q=is%3Apr+is%3Amerged+author%3APaul-Bob), [ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db/pulls?q=is%3Apr+is%3Amerged+author%3APaul-Bob), [Bullet Train](https://github.com/search?q=org%3Abullet-train-co+author%3APaul-Bob+is%3Apr+is%3Amerged&type=pullrequests), [prefixed_ids](https://github.com/excid3/prefixed_ids/pulls?q=is%3Apr+is%3Amerged+author%3APaul-Bob) and [ActiveRecordExtended](https://github.com/GeorgeKaraszi/ActiveRecordExtended/pulls?q=is%3Apr+is%3Amerged+author%3APaul-Bob).
+
+I also build small tools of my own.
+
+- [coexist](https://github.com/Paul-Bob/coexist) writes PR and issue descriptions for people first, with the context for AI agents folded underneath.
+- [all-done](https://github.com/Paul-Bob/all-done) checks whether an agent session is finished and safe to archive, and asks whether to fix, log or drop what's left.
+- [omarchy-super-battery](https://github.com/Paul-Bob/omarchy-super-battery) adds low battery alerts, an auto power saver and a charge limit to [Omarchy](https://omarchy.org)'s battery popup.
 
  <br/>
  
